@@ -413,37 +413,6 @@ After completing Day 1, the following concepts are covered:
 -   Linux Environment
 
 ------------------------------------------------------------------------
-
-# Screenshots and Terminal Outputs
-
-Screenshots of compilation, disassembly, Spike execution, and integer
-representation experiments will be added here.
-
-### RV-DISK1 -- RISC-V ISA
-
-```{=html}
-<!-- Add RV-DISK1 screenshots here -->
-```
-### RV-DISK2 -- C Program and Toolchain
-
-```{=html}
-<!-- Add C program output screenshot here -->
-```
-```{=html}
-<!-- Add GCC compilation and disassembly screenshot here -->
-```
-```{=html}
-<!-- Add Spike simulation and debugging screenshot here -->
-```
-### RV-DISK3 -- Integer Representation
-
-```{=html}
-<!-- Add unsigned 64-bit output screenshot here -->
-```
-```{=html}
-<!-- Add signed 64-bit output screenshot here -->
-```
-
 ------------------------------------------------------------------------
 
 **Day 1 Complete -- RISC-V ISA, Software Toolchain and Integer
