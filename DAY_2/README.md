@@ -5,7 +5,7 @@
 This document covers the Day 2 activities: Application Binary Interface
 (ABI), RISC-V registers and calling conventions, instruction formats,
 C-to-assembly function calls, and a basic RV32IM verification flow using
-Icarus Verilog. Add terminal screenshots in the placeholders at the end.
+Icarus Verilog. 
 
 ------------------------------------------------------------------------
 
